@@ -1,0 +1,9 @@
+
+C:\Users\admin\OneDrive\Documents\project\src\utils\analysisUtils.ts
+  125:32  error  '_financeData' is defined but never used      @typescript-eslint/no-unused-vars
+  134:34  error  '_marketingData' is defined but never used    @typescript-eslint/no-unused-vars
+  143:30  error  '_salesData' is defined but never used        @typescript-eslint/no-unused-vars
+  152:36  error  '_competitionData' is defined but never used  @typescript-eslint/no-unused-vars
+
+✖ 4 problems (4 errors, 0 warnings)
+

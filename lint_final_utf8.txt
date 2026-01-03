@@ -1,0 +1,14 @@
+
+C:\Users\admin\OneDrive\Documents\project\src\contexts\AuthContext.tsx
+  15:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  37:39  error    '_password' is defined but never used                                                                                           @typescript-eslint/no-unused-vars
+  57:56  error    '_password' is defined but never used                                                                                           @typescript-eslint/no-unused-vars
+
+C:\Users\admin\OneDrive\Documents\project\src\contexts\DataContext.tsx
+  26:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\admin\OneDrive\Documents\project\src\contexts\ThemeContext.tsx
+  12:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+??? 5 problems (2 errors, 3 warnings)
+

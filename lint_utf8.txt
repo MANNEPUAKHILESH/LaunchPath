@@ -1,0 +1,33 @@
+
+C:\Users\admin\OneDrive\Documents\project\src\components\analysis\AnalysisResults.tsx
+   8:3  error  'BarChart' is defined but never used               @typescript-eslint/no-unused-vars
+   9:3  error  'Bar' is defined but never used                    @typescript-eslint/no-unused-vars
+  10:3  error  'XAxis' is defined but never used                  @typescript-eslint/no-unused-vars
+  11:3  error  'YAxis' is defined but never used                  @typescript-eslint/no-unused-vars
+  12:3  error  'CartesianGrid' is defined but never used          @typescript-eslint/no-unused-vars
+  13:3  error  'Tooltip' is defined but never used                @typescript-eslint/no-unused-vars
+  24:7  error  'COLORS' is assigned a value but never used        @typescript-eslint/no-unused-vars
+  50:9  error  'domainScores' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\admin\OneDrive\Documents\project\src\components\dashboard\DashboardOverview.tsx
+  7:7  error  'COLORS' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\admin\OneDrive\Documents\project\src\contexts\AuthContext.tsx
+  15:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+  37:39  error    'password' is defined but never used                                                                                            @typescript-eslint/no-unused-vars
+  57:56  error    'password' is defined but never used                                                                                            @typescript-eslint/no-unused-vars
+
+C:\Users\admin\OneDrive\Documents\project\src\contexts\DataContext.tsx
+  26:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\admin\OneDrive\Documents\project\src\contexts\ThemeContext.tsx
+  12:14  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\admin\OneDrive\Documents\project\src\utils\analysisUtils.ts
+  121:32  error  'financeData' is defined but never used      @typescript-eslint/no-unused-vars
+  129:34  error  'marketingData' is defined but never used    @typescript-eslint/no-unused-vars
+  137:30  error  'salesData' is defined but never used        @typescript-eslint/no-unused-vars
+  145:36  error  'competitionData' is defined but never used  @typescript-eslint/no-unused-vars
+
+??? 18 problems (15 errors, 3 warnings)
+
